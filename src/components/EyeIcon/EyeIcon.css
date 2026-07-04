@@ -1,0 +1,11 @@
+.eye-icon{
+    width: 20px;
+    height: 20px;
+    color: #6c6c89;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.eye-icon:hover{
+    color: #fff;
+}

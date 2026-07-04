@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root{
+    font-family: 'Inter', system-ui, Avenir, Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.07);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    display: flex;
+    place-items: center;
+    background: #0a0a10;
+    background-image: 
+    radial-gradient(circle at center, transparent 30%, #0a0a10 100%),
+    linear-gradient(rgba(120, 110, 255, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 110, 255, 0.15) 1px, transparent 1px);
+
+    background-size: 100% 100%, 40px 40px, 40px 40px;
+    background-position: center center, center center, center center;
+    background-attachment: fixed;
+}
+
+#root{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
